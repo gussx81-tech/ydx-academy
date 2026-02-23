@@ -3,22 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YDX Academy | By @Gusstream</title>
+    <title>YDX Academy | @Gusstream</title>
     <style>
-        body { background-color: #050505; color: #00ff00; font-family: 'Courier New', monospace; text-align: center; display: flex; flex-direction: column; justify-content: center; height: 100vh; margin: 0; }
-        .logo { color: #E50914; font-size: 3.5rem; font-weight: bold; text-shadow: 0 0 15px rgba(229, 9, 20, 0.6); }
-        .ydx-box { border: 1px solid #00ff00; padding: 40px; display: inline-block; border-radius: 20px; background: rgba(0, 255, 0, 0.02); }
-        .btn { display: inline-block; margin-top: 25px; padding: 12px 25px; background-color: #E50914; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; transition: 0.3s; }
-        .btn:hover { background-color: #b20710; transform: scale(1.05); }
-        .highlight { color: cyan; }
+        :root {
+            --primary: #E50914; /* Rojo Netflix */
+            --accent: #00ff00;  /* Verde Hacker */
+            --bg: #0a0a0a;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: white;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            border: 1px solid #222;
+            border-radius: 20px;
+            background: linear-gradient(145deg, #0f0f0f, #151515);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+            max-width: 500px;
+            width: 90%;
+        }
+
+        .logo {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            letter-spacing: -2px;
+            text-shadow: 0 0 20px rgba(229, 9, 20, 0.4);
+            margin-bottom: 5px;
+        }
+
+        .academy-tag {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            letter-spacing: 5px;
+            margin-top: -10px;
+            display: block;
+        }
+
+        .description {
+            color: #888;
+            margin: 25px 0;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .highlight {
+            color: var(--accent);
+            font-family: 'Courier New', monospace;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(229, 9, 20, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(229, 9, 20, 0.5);
+            background-color: #f40a16;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #444;
+        }
     </style>
 </head>
 <body>
-    <div class="ydx-box">
-        <div class="logo">YDX ACADEMY</div>
-        <p>Proyectos de Educación y Seguridad Digital <span class="highlight">2026</span></p>
-        <p>Desarrollado por <span class="highlight">@Gusstream</span></p>
-        <a href="https://t.me/Gusstream" class="btn">CONTACTAR EN TELEGRAM</a>
+
+    <div class="container">
+        <div class="logo">YDX</div>
+        <span class="academy-tag">ACADEMY</span>
+        
+        <p class="description">
+            Plataforma educativa de <span class="highlight">Seguridad Digital</span> y 
+            gestión de <span class="highlight">Streaming 2026</span>.
+        </p>
+
+        <a href="https://t.me/Gusstream" class="btn">Acceso Telegram</a>
+
+        <div class="footer">
+            Developed by <b>@Gusstream</b> | System Status: <span style="color:var(--accent)">Online</span>
+        </div>
     </div>
+
 </body>
 </html>
